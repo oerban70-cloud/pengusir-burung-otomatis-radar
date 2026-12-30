@@ -1,8 +1,8 @@
 /*
  * Video YouTube (Short): https://youtube.com/shorts/YjZEd6ca_Uw
- * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=5wLLo8RJlis
+ * Channel: Sagalana - https://www.youtube.com/@sagalana8347
  */
-
 // Pengusir Burung Otomatis — ESP32 + Sensor Radar RCWL-0516 + Buzzer + Servo SG90
 //
 // Masalah: burung memakan padi di sawah menjelang panen, petani harus
