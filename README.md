@@ -6,8 +6,9 @@ berjam-jam. Sensor radar RCWL-0516 mendeteksi gerakan burung dari jauh,
 lalu ESP32 menyalakan buzzer dan mengayunkan servo (lengan pengusir /
 orang-orangan bergerak) sampai burung kabur sebelum sempat mematuk padi.
 
-Video penjelasan (60 detik):
-https://youtube.com/shorts/YjZEd6ca_Uw
+Video YouTube (Short): https://youtube.com/shorts/YjZEd6ca_Uw
+
+Video tutorial lengkap: https://www.youtube.com/watch?v=5wLLo8RJlis
 
 ## Komponen
 
